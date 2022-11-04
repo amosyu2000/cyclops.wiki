@@ -16,11 +16,5 @@
 ## Connecting via VNC
 - In MobaXterm, click __Start a new remote session__.
 - Select __VNC__.
-
-### If the Raspberry Pi is connected to a monitor
-- Under __Remote hostname or IP address__, type `192.168.0.222:0`.
-- When the window prompts you for the password, type `Capstone123!`.
-
-### If the Raspberry Pi is not connected to a monitor
 - Under __Remote hostname or IP address__, type `192.168.0.222:1`.
 - When the window prompts you for the password, type `Capstone123!`.
