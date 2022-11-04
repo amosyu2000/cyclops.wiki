@@ -1,4 +1,4 @@
-If the Raspberry Pi card ever corrupts, we may have to clean install the Raspbian image. We will then have to set up the environment to how it was.
+If the Raspberry Pi card ever corrupts, we may have to clean install the Raspbian image. We will then have to set up the environment to restore it to how it was.
 
 ## Setting up Raspberry Pi Configuration
 - With a monitor plugged in, open __Applications Menu__ > __Preferences__ > __Raspberry Pi Configuration__
