@@ -3,6 +3,7 @@
 - [2. Creating an Issue](#2-creating-an-issue)
 - [3. Creating a New Branch](#3-creating-a-new-branch)
 - [4. Submitting a Pull Request](#4-submitting-a-pull-request)
+	- [4.1. If you edited markdown files](#41-if-you-edited-markdown-files)
 - [5. Reviewing a Pull Request](#5-reviewing-a-pull-request)
 - [6. Amending a Pull Request](#6-amending-a-pull-request)
 
@@ -58,6 +59,15 @@ _To begin working on an issue, the first step is creating a new branch to work o
 1. Switch to your new branch.  
 
 ## 4. Submitting a Pull Request
+
+### 4.1. If you edited markdown files
+
+1. Navigate to the Marketplace by clicking __Extensions__ on the left menu bar or typing __Ctrl+Shift+X__.  
+1. Install Markdown All In One from the Marketplace.  
+1. Install Markdown PDF from the Marketplace.  
+1. If you edited any section title, run __Markdown All In One: Update Table Of Contents__ in the terminal (__Ctrl+Shift+P__).
+1. If you added or removed any sections, run __Markdown All In One: Add/Update section numbers__, then __Markdown All In One: Update Table Of Contents__ in the terminal (__Ctrl+Shift+P__).  
+1. Run __Markdown PDF: Export (pdf)__ in the terminal (__Ctrl+Shift+P__).  
 
 _Once your code is ready to be merged, push it to remote repository and create a pull request._  
 
