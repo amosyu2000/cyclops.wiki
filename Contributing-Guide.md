@@ -63,8 +63,8 @@ _To begin working on an issue, the first step is creating a new branch to work o
 ### 4.1. If you edited markdown files
 
 1. Navigate to the Marketplace by clicking __Extensions__ on the left menu bar or typing __Ctrl+Shift+X__.  
-1. Install Markdown All In One from the Marketplace.  
-1. Install Markdown PDF from the Marketplace.  
+1. Install Markdown All In One and Markdown PDF from the Marketplace.  
+![image](https://user-images.githubusercontent.com/46848538/211873343-3c589494-f047-401a-bcea-678ae8197063.png)
 1. If you edited any section title, run __Markdown All In One: Update Table Of Contents__ in the terminal (__Ctrl+Shift+P__).
 1. If you added or removed any sections, run __Markdown All In One: Add/Update section numbers__, then __Markdown All In One: Update Table Of Contents__ in the terminal (__Ctrl+Shift+P__).  
 1. Run __Markdown PDF: Export (pdf)__ in the terminal (__Ctrl+Shift+P__).  
