@@ -6,7 +6,7 @@
 - [Teams](https://gitlab.cas.mcmaster.ca/courses/capstone/-/blob/main/Teams/TeamComposition.csv)
 
 ## Guides
-- [GitHub Usage Guide](https://github.com/amosyu2000/cyclops/wiki/GitHub-Usage-Guide)
+- [Contributing Guide](https://github.com/amosyu2000/cyclops/wiki/Contributing-Guide)
 - [Connecting to the Raspberry Pi](https://github.com/amosyu2000/cyclops/wiki/Connecting-to-the-Raspberry-Pi)
 - [Raspberry Pi Setup Guide](https://github.com/amosyu2000/cyclops/wiki/Raspberry-Pi-Setup-Guide)
 - [Troubleshooting Guide](https://github.com/amosyu2000/cyclops/wiki/Troubleshooting-Guide)
