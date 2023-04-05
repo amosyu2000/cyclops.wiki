@@ -8,7 +8,7 @@ Follow this template when creating a new document.
 </a>
 
 # (DOCUMENT TITLE) <!-- omit in toc -->
-Cyclops Ride Assist: Real-time bicycle crash detection and blindspot monitoring.<br/>  
+Cyclops Ride Assist: Cyclops Ride Assist: Real-Time Monitoring System<br/>  
 __Team 9__  
 Aaron Li (lia79)  
 Amos Cheung (cheuny2)  
@@ -47,7 +47,7 @@ Manny Lemos (lemosm1)
 </a>
 
 # (DOCUMENT TITLE) <!-- omit in toc -->
-Cyclops Ride Assist: Real-time bicycle crash detection and blindspot monitoring.<br/>  
+Cyclops Ride Assist: Cyclops Ride Assist: Real-Time Monitoring System<br/>  
 __Team 9__  
 Aaron Li (lia79)  
 Amos Cheung (cheuny2)  
